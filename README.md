@@ -47,14 +47,12 @@ I did a Generative AI internship at NorthBay Solutions, where I worked with Lang
 ![PyTorch](https://img.shields.io/badge/PyTorch-000000?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-000000?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
 ![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=150458)
-![NumPy](https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=013243)
 ![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=F37626)
 ![Google Colab](https://img.shields.io/badge/Google%20Colab-000000?style=for-the-badge&logo=googlecolab&logoColor=F9AB00)
 
 ### Generative AI and LLMs
 ![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge&logo=langchain&logoColor=1C3C3C)
 ![Claude](https://img.shields.io/badge/Claude%20API-000000?style=for-the-badge&logo=anthropic&logoColor=D97757)
-![Gemini](https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=8E75B2)
 ![RAG](https://img.shields.io/badge/RAG%20Pipelines-000000?style=for-the-badge&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS%20Vector%20Search-000000?style=for-the-badge&logoColor=white)
 
